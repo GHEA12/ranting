@@ -1,0 +1,55 @@
+{
+  "network": "stellar-testnet",
+  "source": "GAP7XIU4AIGP2BUFTTBAHJPZSE5FFPPP2OS2NBVZ66NQXZYRUBMRA2NI",
+  "sequence": 27096875656019969,
+  "fee_stroops": 3000,
+  "memo": "Ranting payroll split",
+  "operations": [
+    {
+      "type": "Payment",
+      "destination": "GAKA6PA3BKNAIOIKI5YNSRVJPI5BHF3LA7JASCRZR2JLZ4SRXOJAXA6M",
+      "amount_xlm": "50"
+    },
+    {
+      "type": "Payment",
+      "destination": "GB2BTLH7Z2DO7L4PDT5UQX4G4TWWCCX4AOZIQQFU64MRG3CFVMWQ63AQ",
+      "amount_xlm": "30"
+    },
+    {
+      "type": "CreateAccount",
+      "destination": "GAUR7BQ5M3BEFSFMP7UX6UQ7ESK6T67O27YZQR6XOWAZIYSJI7VSXUN6",
+      "amount_xlm": "20"
+    }
+  ],
+  "signed": true,
+  "tx_hash": "9afcc3078c266be4f58863ee52b20a5afaa5a10470d541860a97ebbca8e34cbb",
+  "submitted": true,
+  "successful": true,
+  "ledger": 6410771,
+  "explorer": "https://stellar.expert/explorer/testnet/tx/9afcc3078c266be4f58863ee52b20a5afaa5a10470d541860a97ebbca8e34cbb",
+  "horizon_tx": "https://horizon-testnet.stellar.org/transactions/9afcc3078c266be4f58863ee52b20a5afaa5a10470d541860a97ebbca8e34cbb",
+  "payer_balance_after_xlm": "9899.9999700",
+  "recipients": [
+    {
+      "label": "Freelancer A",
+      "public_key": "GAKA6PA3BKNAIOIKI5YNSRVJPI5BHF3LA7JASCRZR2JLZ4SRXOJAXA6M",
+      "percent": 50,
+      "account_existed_before": true,
+      "balance_after_xlm": "10050.0000000"
+    },
+    {
+      "label": "Freelancer B",
+      "public_key": "GB2BTLH7Z2DO7L4PDT5UQX4G4TWWCCX4AOZIQQFU64MRG3CFVMWQ63AQ",
+      "percent": 30,
+      "account_existed_before": true,
+      "balance_after_xlm": "10030.0000000"
+    },
+    {
+      "label": "Freelancer C",
+      "public_key": "GAUR7BQ5M3BEFSFMP7UX6UQ7ESK6T67O27YZQR6XOWAZIYSJI7VSXUN6",
+      "percent": 20,
+      "account_existed_before": false,
+      "balance_after_xlm": "20.0000000"
+    }
+  ]
+}
